@@ -1,0 +1,1105 @@
+{
+  "settings": {
+    "siteName": "Electroz",
+    "siteFull": "Electroz Events & Entertainment",
+    "phone": "+91 92272 22247",
+    "email": "electrozevents@gmail.com",
+    "studio": "Ahmedabad India — projects nationwide",
+    "hours": "Mon – Sat, 10am – 7pm IST",
+    "socials": {
+      "instagram": "#",
+      "linkedin": "#",
+      "youtube": "#",
+      "facebook": "#"
+    }
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About Us",
+      "href": "/about"
+    },
+    {
+      "label": "Services",
+      "href": "/services",
+      "dropdown": [
+        {
+          "label": "Corporate Events",
+          "href": "/service-corporate",
+          "n": "01"
+        },
+        {
+          "label": "Weddings",
+          "href": "/service-weddings",
+          "n": "02"
+        },
+        {
+          "label": "Artist Management",
+          "href": "/service-artists",
+          "n": "03"
+        },
+        {
+          "label": "Music & Concerts",
+          "href": "/service-concerts",
+          "n": "04"
+        },
+        {
+          "label": "Sports Events",
+          "href": "/service-sports",
+          "n": "05"
+        }
+      ]
+    },
+    {
+      "label": "Experiences",
+      "href": "/experiences"
+    },
+    {
+      "label": "Artists",
+      "href": "/artists"
+    },
+    {
+      "label": "Work",
+      "href": "/work"
+    },
+    {
+      "label": "Insights",
+      "href": "/insights"
+    }
+  ],
+  "footer": {
+    "tagline": "Plan Less.<br>Experience More.",
+    "columns": [
+      {
+        "heading": "Company",
+        "links": [
+          {
+            "label": "About",
+            "href": "/about"
+          },
+          {
+            "label": "Our Approach",
+            "href": "/experiences"
+          },
+          {
+            "label": "Work",
+            "href": "/work"
+          },
+          {
+            "label": "Careers",
+            "href": "/contact"
+          }
+        ]
+      },
+      {
+        "heading": "Services",
+        "links": [
+          {
+            "label": "Corporate Events",
+            "href": "/service-corporate"
+          },
+          {
+            "label": "Weddings",
+            "href": "/service-weddings"
+          },
+          {
+            "label": "Artist Management",
+            "href": "/service-artists"
+          },
+          {
+            "label": "Music & Concerts",
+            "href": "/service-concerts"
+          },
+          {
+            "label": "Sports Events",
+            "href": "/service-sports"
+          }
+        ]
+      },
+      {
+        "heading": "Explore",
+        "links": [
+          {
+            "label": "Artists",
+            "href": "/artists"
+          },
+          {
+            "label": "Experiences",
+            "href": "/experiences"
+          },
+          {
+            "label": "Insights",
+            "href": "/insights"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ]
+      },
+      {
+        "heading": "Social",
+        "links": [
+          {
+            "label": "Instagram",
+            "href": "#"
+          },
+          {
+            "label": "LinkedIn",
+            "href": "#"
+          },
+          {
+            "label": "YouTube",
+            "href": "#"
+          },
+          {
+            "label": "Facebook",
+            "href": "#"
+          }
+        ]
+      }
+    ]
+  },
+  "stats": [
+    {
+      "to": 100,
+      "suffix": "+",
+      "label": "Events Managed"
+    },
+    {
+      "to": 50,
+      "suffix": "+",
+      "label": "Artists &amp; Performers"
+    },
+    {
+      "to": 25,
+      "suffix": "+",
+      "label": "Cities"
+    },
+    {
+      "to": 10,
+      "suffix": "+",
+      "label": "Years Of Experience"
+    },
+    {
+      "to": 1,
+      "suffix": "",
+      "label": "Obsession — Great Experiences"
+    }
+  ],
+  "services": [
+    {
+      "slug": "/service-corporate",
+      "no": "01",
+      "key": "corporate",
+      "label": "Corporate Events",
+      "heroTitle": "BUSINESS, BUT MAKE<br>IT AN <span class=\"accent-text\">EXPERIENCE.</span>",
+      "eyebrow": "Corporate Event Management",
+      "heroSub": "From leadership summits and conferences to product launches, award nights and corporate celebrations — we manage every detail that turns a business event into a memorable experience.",
+      "image": "https://images.unsplash.com/photo-1758507595623-811a2ea5cb7b?q=80&w=1600&auto=format&fit=crop",
+      "cardImage": "https://images.unsplash.com/photo-1775902087078-ecee948a7c6a?q=80&w=1600&auto=format&fit=crop",
+      "include": [
+        "Conferences",
+        "Product Launches",
+        "Corporate Celebrations",
+        "Award Nights",
+        "Annual Functions",
+        "Dealer Meets",
+        "Leadership Summits",
+        "Brand Activations",
+        "Employee Engagement Events",
+        "MICE & Corporate Experiences"
+      ],
+      "chain": [
+        "Concept",
+        "Venue",
+        "Production",
+        "Branding",
+        "Guest Management",
+        "Technology",
+        "Hospitality",
+        "Execution"
+      ],
+      "cta": "Explore Corporate Events",
+      "tone": "professional",
+      "seoTitle": "Corporate Event Management Company | Electroz Events & Entertainment",
+      "seoDesc": "End-to-end corporate event management — conferences, product launches, leadership summits, award nights and brand activations. Concept to on-ground execution, managed by one team.",
+      "intro": {
+        "eyebrow": "Corporate Events",
+        "headline": "Every Business Event Is A Brand Moment.",
+        "copy": "Leadership summits, product launches, dealer meets and award nights all carry a business objective behind them — alignment, visibility, motivation, or growth. We manage the strategy, production and guest experience so that objective actually lands, not just the aesthetics on the day."
+      }
+    },
+    {
+      "slug": "/service-weddings",
+      "no": "02",
+      "key": "wedding",
+      "label": "Wedding Events",
+      "heroTitle": "YOUR BIG DAY.<br>OUR <span class=\"accent-text\">BIGGEST PRODUCTION.</span>",
+      "eyebrow": "Wedding Event Management",
+      "heroSub": "From intimate celebrations to multi-day destination weddings, we manage the details, vendors, timelines and experiences that make your wedding feel effortless.",
+      "image": "https://images.unsplash.com/photo-1513262834354-6b2bca9b5b8d?q=80&w=1600&auto=format&fit=crop",
+      "cardImage": "https://images.unsplash.com/photo-1649615644623-a4f6220f4352?q=80&w=1600&auto=format&fit=crop",
+      "include": [
+        "Destination Weddings",
+        "Engagements",
+        "Sangeet",
+        "Mehendi",
+        "Reception",
+        "Cocktail Nights",
+        "Wedding Ceremonies",
+        "Pre-Wedding Celebrations",
+        "Guest Hospitality",
+        "Wedding Entertainment"
+      ],
+      "chain": [
+        "Planning",
+        "Venue",
+        "Decor",
+        "Hospitality",
+        "Artists",
+        "Logistics",
+        "Guest Experience",
+        "Production",
+        "On-Ground Management"
+      ],
+      "cta": "Plan Your Wedding",
+      "tone": "professional",
+      "seoTitle": "Wedding Event Management & Planning | Electroz Events & Entertainment",
+      "seoDesc": "Destination weddings, sangeet, mehendi, receptions and multi-day celebrations — planned and managed end-to-end, from decor and hospitality to artists and on-ground execution.",
+      "intro": {
+        "eyebrow": "Wedding Events",
+        "headline": "Your Wedding, Minus The Stress.",
+        "copy": "A wedding is dozens of smaller events stitched into one story — engagement, mehendi, sangeet, ceremony, reception — each with its own vendors, guest lists and timings. We manage the entire arc so your family gets to actually attend their own wedding, instead of running it."
+      }
+    },
+    {
+      "slug": "/service-artists",
+      "no": "03",
+      "key": "artists",
+      "label": "Artist Management",
+      "heroTitle": "THE RIGHT ARTIST.<br>THE RIGHT <span class=\"accent-text\">STAGE.</span>",
+      "eyebrow": "Artist Booking & Management",
+      "heroSub": "We connect events with the right talent and manage everything around the performance — from artist selection and negotiations to contracts, travel, hospitality and show-day execution.",
+      "image": "https://images.unsplash.com/photo-1611119267731-def592cb04d5?q=80&w=1600&auto=format&fit=crop",
+      "cardImage": "https://images.unsplash.com/photo-1526749464606-83091e34a261?q=80&w=1600&auto=format&fit=crop",
+      "include": [
+        "Artist Booking",
+        "Celebrity Management",
+        "Singer Management",
+        "DJ Management",
+        "Influencer Management",
+        "Celebrity Appearances",
+        "Artist Negotiations",
+        "Contracts",
+        "Travel & Hospitality",
+        "Artist Rider Management",
+        "Backstage Management",
+        "Performance Coordination"
+      ],
+      "chain": [
+        "Brief",
+        "Talent Shortlist",
+        "Negotiation",
+        "Contracts",
+        "Travel",
+        "Rider &amp; Hospitality",
+        "Backstage",
+        "Performance"
+      ],
+      "cta": "Explore Artists",
+      "tone": "energetic",
+      "seoTitle": "Artist Management & Booking Company | Electroz Events & Entertainment",
+      "seoDesc": "Talent management and artist booking — singers, DJs, bands, celebrities and influencers. We handle negotiations, contracts, travel, riders and backstage execution end-to-end.",
+      "intro": {
+        "eyebrow": "Artist Management",
+        "headline": "Talent Management + Booking + Execution.",
+        "copy": "Booking an artist is the easy part. Getting them on stage, on time, on brief and on budget is the job. We manage the entire talent relationship — from shortlist and negotiation through contracts, travel, hospitality, rider management and backstage coordination."
+      }
+    },
+    {
+      "slug": "/service-concerts",
+      "no": "04",
+      "key": "concerts",
+      "label": "Music Events & Concerts",
+      "heroTitle": "TURN UP THE ENERGY.<br>WE'LL <span class=\"accent-text\">RUN THE SHOW.</span>",
+      "eyebrow": "Concert & Music Event Management",
+      "heroSub": "From intimate live gigs to massive concerts and music festivals, we manage the production, artists, audience experience and operations that bring the show to life.",
+      "image": "https://images.unsplash.com/photo-1573152958734-1922c188fba3?q=80&w=1600&auto=format&fit=crop",
+      "cardImage": "https://images.unsplash.com/photo-1728060555007-caf613be11d9?q=80&w=1600&auto=format&fit=crop",
+      "include": [
+        "Concerts",
+        "Music Festivals",
+        "Live Shows",
+        "DJ Nights",
+        "Club Events",
+        "College Festivals",
+        "Cultural Events",
+        "Brand Music Experiences",
+        "Public Events",
+        "Private Music Events"
+      ],
+      "chain": [
+        "Artist",
+        "Stage",
+        "Sound",
+        "Light",
+        "Production",
+        "Security",
+        "Crowd Management",
+        "Ticketing",
+        "Hospitality",
+        "Show Flow"
+      ],
+      "cta": "Create a Concert",
+      "tone": "energetic",
+      "seoTitle": "Concert & Live Event Production Company | Electroz Events & Entertainment",
+      "seoDesc": "Live event production for concerts, music festivals and DJ nights — artist coordination, staging, sound and light, crowd management, ticketing and full show-flow execution.",
+      "intro": {
+        "eyebrow": "Music & Concerts",
+        "headline": "No Loose Ends. Just Good Times.",
+        "copy": "A great show is a hundred systems running in sync — artist, stage, sound, light, security, ticketing and crowd flow. We manage all of it, so the only thing your audience feels is the energy in the room."
+      }
+    },
+    {
+      "slug": "/service-sports",
+      "no": "05",
+      "key": "sports",
+      "label": "Sports Events",
+      "heroTitle": "GAME ON.<br>WE MANAGE THE <span class=\"accent-text\">MATCH DAY.</span>",
+      "eyebrow": "Sports Event Management",
+      "heroSub": "Corporate cricket leagues, box cricket nights and women's cricket tournaments — we manage teams, venues, officials, equipment and match-day operations end-to-end.",
+      "image": "https://images.unsplash.com/photo-1594470117722-de4b9a02ebed?q=80&w=1600&auto=format&fit=crop",
+      "cardImage": "https://images.unsplash.com/photo-1595210382051-4d2c31fcc2f4?q=80&w=1600&auto=format&fit=crop",
+      "include": [
+        "Cricket Tournaments",
+        "Corporate Cricket Leagues",
+        "T20 Team Cricket",
+        "Box Cricket",
+        "Women's Cricket",
+        "Sports Days",
+        "Trophy Nights",
+        "Fan Engagement",
+        "Umpiring & Officiating",
+        "Sponsorship Activation"
+      ],
+      "chain": [
+        "Format &amp; Rules",
+        "Team Registration",
+        "Venue &amp; Pitch",
+        "Officials",
+        "Equipment",
+        "Scheduling",
+        "Hospitality",
+        "Match-Day Execution"
+      ],
+      "cta": "Host a Cricket Event",
+      "tone": "energetic",
+      "seoTitle": "Sports & Cricket Event Management Company | Electroz Events & Entertainment",
+      "seoDesc": "Cricket event management — T20 team cricket, box cricket and women's cricket tournaments. Teams, venues, officials, equipment and match-day execution, managed end-to-end.",
+      "intro": {
+        "eyebrow": "Sports Events",
+        "headline": "From Corner Turf To Full Stadium.",
+        "copy": "Whether it's a corporate box cricket night or a multi-team T20 tournament, a sports event lives or dies on scheduling, officiating and match-day operations. We manage the whole fixture — teams, venues, umpires, equipment and the experience around the game."
+      },
+      "cricketFormats": [
+        {
+          "title": "T20 Team Cricket",
+          "desc": "Multi-team T20 tournaments and corporate leagues — fixtures, points tables, umpires and trophy night, fully managed.",
+          "image": "https://images.unsplash.com/photo-1652513842544-ca66b676757a?q=80&w=1600&auto=format&fit=crop"
+        },
+        {
+          "title": "Women's Cricket",
+          "desc": "Dedicated women's cricket tournaments and leagues — team formation, venues and match-day operations built around the format.",
+          "image": "https://images.unsplash.com/photo-1729027696167-0f3aa8e92e64?q=80&w=1600&auto=format&fit=crop"
+        },
+        {
+          "title": "Box Cricket",
+          "desc": "Fast-paced box cricket nights for corporates and communities — turf booking, team draws and equipment, sorted end-to-end.",
+          "image": "https://images.unsplash.com/photo-1674986778924-7a33c1531443?q=80&w=1600&auto=format&fit=crop"
+        }
+      ]
+    }
+  ],
+  "work": [
+    {
+      "image": "https://images.unsplash.com/photo-1785807047456-f6df91176a5b?q=80&w=1600&auto=format&fit=crop",
+      "name": "Nova Leadership Summit",
+      "cat": "corporate",
+      "catLabel": "Corporate",
+      "location": "Mumbai · 450 guests",
+      "services": "Strategy · Venue · Production · Hospitality",
+      "wide": true,
+      "desc": "A three-day leadership summit for 450 senior executives — full production, guest logistics and a keynote stage built from scratch."
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1700062069869-0c59ff21fa3b?q=80&w=1600&auto=format&fit=crop",
+      "name": "The Malhotra Wedding",
+      "cat": "weddings",
+      "catLabel": "Wedding",
+      "location": "Udaipur · 3 days",
+      "services": "Planning · Decor · Artists · Hospitality",
+      "desc": "A three-day destination wedding across two palaces — mehendi, sangeet, ceremony and reception, with 600 guests flown in from 4 countries."
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=1600&auto=format&fit=crop",
+      "name": "Nightfall Music Festival",
+      "cat": "concerts",
+      "catLabel": "Concert",
+      "location": "Goa · 12,000 capacity",
+      "services": "Production · Security · Crowd Management · Ticketing",
+      "desc": "A two-day, three-stage music festival — full sound and light production, 40+ vendors, and zero incidents across 12,000 attendees."
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1642344741786-97a10415a0ba?q=80&w=1600&auto=format&fit=crop",
+      "name": "DJ Rhea — India Tour",
+      "cat": "artists",
+      "catLabel": "Artist",
+      "location": "8 Cities",
+      "services": "Booking · Travel · Riders · Backstage",
+      "desc": "An 8-city club tour — contracts, travel, hospitality and rider management coordinated end-to-end for the artist and every venue."
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1625643268477-838321f445bb?q=80&w=1600&auto=format&fit=crop",
+      "name": "Verve Retail Award Night",
+      "cat": "corporate",
+      "catLabel": "Corporate",
+      "location": "Delhi NCR · 800 guests",
+      "services": "Concept · Branding · Guest Management",
+      "desc": "An annual award night for 800 employees and partners — stage design, branding and a guest experience built around recognition."
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1641996250159-9d2bbfb483fa?q=80&w=1600&auto=format&fit=crop",
+      "name": "Sharma Sangeet & Reception",
+      "cat": "weddings",
+      "catLabel": "Wedding",
+      "location": "Jaipur",
+      "services": "Decor · Entertainment · Logistics",
+      "desc": "A single-city, multi-function wedding — sangeet choreography, reception entertainment and full on-ground logistics."
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1644959166965-8606f1ce1f06?q=80&w=1600&auto=format&fit=crop",
+      "name": "Skyline College Fest",
+      "cat": "concerts",
+      "catLabel": "Concert",
+      "location": "Bengaluru · 6,000 capacity",
+      "services": "Artist Line-Up · Production · Crowd Management",
+      "desc": "A two-day college festival headlined by four touring artists — full stage production and student-safety-first crowd management."
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1595422656857-ced3a4a0ce25?q=80&w=1600&auto=format&fit=crop",
+      "name": "Aria Kapoor — Live",
+      "cat": "artists",
+      "catLabel": "Artist",
+      "location": "Multi-City",
+      "services": "Performance Coordination · Contracts",
+      "desc": "Ongoing performance management for a touring playback singer — negotiations, contracts and show-day coordination."
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1759496434742-771c92e66103?q=80&w=1600&auto=format&fit=crop",
+      "name": "Lumen Tech Product Launch",
+      "cat": "corporate",
+      "catLabel": "Corporate",
+      "location": "Hyderabad · 300 guests",
+      "services": "Branding · Technology · Guest Experience",
+      "desc": "A product launch built around an immersive tech showcase — branding, AV production and a guided guest journey."
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1750716413756-b66624b64ce4?q=80&w=1600&auto=format&fit=crop",
+      "name": "Corporate Champions T20 League",
+      "cat": "sports",
+      "catLabel": "Sports",
+      "location": "Mumbai · 16 teams",
+      "services": "Team Registration · Venue · Officials · Scheduling",
+      "wide": true,
+      "desc": "A 16-team corporate T20 tournament — fixtures, umpires, equipment and a full trophy night, managed start to finish."
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1659081422899-379c50e7a7b5?q=80&w=1600&auto=format&fit=crop",
+      "name": "Women's Premier Box League",
+      "cat": "sports",
+      "catLabel": "Sports",
+      "location": "Pune · 8 teams",
+      "services": "Women's Cricket · Box Cricket · Match-Day Ops",
+      "desc": "A women's box cricket league across 8 teams — turf bookings, team draws and match-day operations end-to-end."
+    }
+  ],
+  "artists": [
+    {
+      "image": "https://images.unsplash.com/photo-1517230878791-4d28214057c2?q=80&w=1600&auto=format&fit=crop",
+      "name": "Aria Kapoor",
+      "genre": "Pop / Playback Singer",
+      "cat": "singers",
+      "availability": "Available Q3–Q4"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1780564645665-47ada9704804?q=80&w=1600&auto=format&fit=crop",
+      "name": "Zayn Rehman",
+      "genre": "Indie / Rock Vocalist",
+      "cat": "singers",
+      "availability": "Available on request"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1559519530-ae79fe5bffc8?q=80&w=1600&auto=format&fit=crop",
+      "name": "Naina Rao",
+      "genre": "Classical Fusion",
+      "cat": "singers",
+      "availability": "Booking for 2027"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1593359863503-f598684c806f?q=80&w=1600&auto=format&fit=crop",
+      "name": "DJ Kavir",
+      "genre": "House / EDM",
+      "cat": "djs",
+      "availability": "Available on request"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1630713815198-17ff8a8a7103?q=80&w=1600&auto=format&fit=crop",
+      "name": "DJ Rhea",
+      "genre": "Bollywood / Commercial",
+      "cat": "djs",
+      "availability": "Touring — ask for dates"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1651748749471-ffb243c9ca2b?q=80&w=1600&auto=format&fit=crop",
+      "name": "DJ Arjun V",
+      "genre": "Techno / Underground",
+      "cat": "djs",
+      "availability": "Available on request"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1605004992659-832f10e0b374?q=80&w=1600&auto=format&fit=crop",
+      "name": "The Midnight Collective",
+      "genre": "Live Band — Funk/Soul",
+      "cat": "bands",
+      "availability": "Available on request"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1760574752329-5df6337d37f1?q=80&w=1600&auto=format&fit=crop",
+      "name": "Echo Street",
+      "genre": "Live Band — Rock",
+      "cat": "bands",
+      "availability": "Booking for 2027"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?q=80&w=1600&auto=format&fit=crop",
+      "name": "Kabir & The Keys",
+      "genre": "Acoustic / Lounge",
+      "cat": "performers",
+      "availability": "Available on request"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1521547418549-6a31aad7c177?q=80&w=1600&auto=format&fit=crop",
+      "name": "Studio 9 Dance Co.",
+      "genre": "Choreographed Performance",
+      "cat": "performers",
+      "availability": "Available on request"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1619361368200-b2e41e9c3104?q=80&w=1600&auto=format&fit=crop",
+      "name": "Vivaan Shroff",
+      "genre": "Celebrity Guest Appearance",
+      "cat": "celebrities",
+      "availability": "By negotiation"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1748597603496-a0d58f4d7932?q=80&w=1600&auto=format&fit=crop",
+      "name": "Meera Chopra",
+      "genre": "Celebrity Performer",
+      "cat": "celebrities",
+      "availability": "By negotiation"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1673767298248-b128f17f89af?q=80&w=1600&auto=format&fit=crop",
+      "name": "Ishaan Vora",
+      "genre": "Content Creator",
+      "cat": "influencers",
+      "availability": "Available on request"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1673767297196-ce9739933932?q=80&w=1600&auto=format&fit=crop",
+      "name": "Riya Malhotra",
+      "genre": "Lifestyle Influencer",
+      "cat": "influencers",
+      "availability": "Available on request"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1485579149621-3123dd979885?q=80&w=1600&auto=format&fit=crop",
+      "name": "Meher Sinha",
+      "genre": "Anchor / Host",
+      "cat": "hosts",
+      "availability": "Available on request"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1590602846581-7d3eec520d07?q=80&w=1600&auto=format&fit=crop",
+      "name": "Rohan D'Souza",
+      "genre": "Corporate Emcee",
+      "cat": "hosts",
+      "availability": "Available on request"
+    }
+  ],
+  "insights": [
+    {
+      "image": "https://images.unsplash.com/photo-1727097467318-35fe841b0009?q=80&w=1600&auto=format&fit=crop",
+      "cat": "Production",
+      "title": "What Actually Goes Wrong On Show Day (And How We Plan For It)",
+      "excerpt": "The generator that fails, the artist flight that's delayed, the vendor who doesn't show — a look at the contingency planning most event teams skip.",
+      "date": "Jul 2026"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1768508948462-58962b3ab650?q=80&w=1600&auto=format&fit=crop",
+      "cat": "Corporate",
+      "title": "Why Your Leadership Summit Needs A Run-Sheet, Not A Schedule",
+      "excerpt": "The difference between a timeline and a minute-by-minute execution plan — and why it's the single biggest predictor of a smooth event.",
+      "date": "Jun 2026"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1774545272426-264af5db8d01?q=80&w=1600&auto=format&fit=crop",
+      "cat": "Weddings",
+      "title": "Planning A Multi-Day Wedding Without Losing Your Mind",
+      "excerpt": "How we sequence engagement, mehendi, sangeet, ceremony and reception into one manageable, guest-friendly week.",
+      "date": "May 2026"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1574155267225-3b5423dd45d9?q=80&w=1600&auto=format&fit=crop",
+      "cat": "Artist Management",
+      "title": "Reading The Rider: What Artist Contracts Actually Cover",
+      "excerpt": "Travel, hospitality, technical specs and everything else buried in an artist rider — and why it matters for your budget.",
+      "date": "Apr 2026"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1687963476981-7e839fc0e309?q=80&w=1600&auto=format&fit=crop",
+      "cat": "Concerts",
+      "title": "Crowd Management 101: Designing For 10,000 People",
+      "excerpt": "Ingress, egress, barricading and security — the invisible systems that make a large-scale concert feel effortless.",
+      "date": "Mar 2026"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1646066490241-d386dbb63539?q=80&w=1600&auto=format&fit=crop",
+      "cat": "Behind The Scenes",
+      "title": "Inside Our Pre-Event Command Centre",
+      "excerpt": "A look at how our on-ground team tracks fifty moving parts in real time without dropping a single one.",
+      "date": "Feb 2026"
+    }
+  ],
+  "pages": {
+    "home": {
+      "hero": {
+        "tagPill": "Corporate · Weddings · Artists · Concerts · Sports",
+        "titleLine1": "WE MANAGE THE MOMENTS",
+        "titleLine2": "<span class=\"accent-text\">YOU REMEMBER.",
+        "sub": "Corporate events. Weddings. Artists. Concerts. Sports. One team managing every detail, every moment and every moving part.",
+        "ctaPrimary": "Start Your Event",
+        "ctaSecondary": "Explore Our Work ↓",
+        "images": [
+          "https://images.unsplash.com/photo-1762968274962-20c12e6e8ecd?q=80&w=900&auto=format&fit=crop",
+          "https://images.unsplash.com/photo-1670028514318-0ac718c0590d?q=80&w=900&auto=format&fit=crop",
+          "https://images.unsplash.com/photo-1727424831565-7ce0c8ab0610?q=80&w=900&auto=format&fit=crop",
+          "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?q=80&w=900&auto=format&fit=crop",
+          "https://images.unsplash.com/photo-1606150119193-69ed87009dcf?q=80&w=900&auto=format&fit=crop",
+          "https://images.unsplash.com/photo-1682133114083-81319fc857fe?q=80&w=900&auto=format&fit=crop",
+          "https://images.unsplash.com/photo-1574154894072-18ba0d48321b?q=80&w=900&auto=format&fit=crop",
+          "https://images.unsplash.com/photo-1647296020388-787fdae78e3c?q=80&w=900&auto=format&fit=crop"
+        ]
+      },
+      "marquee": [
+        "CORPORATE",
+        "WEDDINGS",
+        "ARTISTS",
+        "CONCERTS",
+        "SPORTS",
+        "EXPERIENCES"
+      ],
+      "intro": {
+        "eyebrow": "The Philosophy",
+        "statementLine1": "EVENTS ARE EASY TO ATTEND.",
+        "statementLine2": "<span class=\"fade\">THEY'RE HARD TO MANAGE.</span>",
+        "lede": "We take care of the planning, people, production, logistics, artists, vendors and everything in between — so you can focus on the experience."
+      },
+      "whyUs": [
+        {
+          "num": "01",
+          "title": "End-to-End Management",
+          "desc": "One team handling the entire event ecosystem."
+        },
+        {
+          "num": "02",
+          "title": "Creative Thinking",
+          "desc": "Ideas that don't feel copy-pasted."
+        },
+        {
+          "num": "03",
+          "title": "Reliable Execution",
+          "desc": "Plans are great. Execution is everything."
+        },
+        {
+          "num": "04",
+          "title": "Entertainment Network",
+          "desc": "Access to artists, performers and entertainment talent."
+        },
+        {
+          "num": "05",
+          "title": "Production Power",
+          "desc": "Technical production, staging, sound, lighting and event infrastructure."
+        },
+        {
+          "num": "06",
+          "title": "On-Ground Control",
+          "desc": "Because the real test starts when the doors open."
+        }
+      ],
+      "bigStatement": "WE DON'T JUST PLAN THE EVENT.<br><span class=\"accent-text\">WE OWN THE EXECUTION.</span>",
+      "scale": [
+        {
+          "label": "Intimate",
+          "size": "50–200",
+          "title": "Intimate",
+          "desc": "Private celebrations, luxury gatherings and exclusive experiences."
+        },
+        {
+          "label": "Large Scale",
+          "size": "200–5K",
+          "title": "Large Scale",
+          "desc": "Corporate events, weddings, concerts and public events."
+        },
+        {
+          "label": "Massive",
+          "size": "5K+",
+          "title": "Massive",
+          "desc": "Festivals, large concerts, multi-city events and high-volume experiences."
+        }
+      ],
+      "testimonials": [
+        {
+          "quote": "Electroz didn't just plan our summit, they ran it like clockwork. Every vendor, every cue, every guest — handled.",
+          "name": "Ritika Shah",
+          "role": "Head of Marketing, Nova Finserv",
+          "avatar": "https://images.unsplash.com/photo-1589386417686-0d34b5903d23?q=80&w=200&auto=format&fit=crop"
+        },
+        {
+          "quote": "Our wedding felt effortless because of everything happening behind the scenes that we never had to think about.",
+          "name": "Aditya &amp; Naina Malhotra",
+          "role": "Destination Wedding, Udaipur",
+          "avatar": "https://images.unsplash.com/photo-1521543387600-c745f8e83d77?q=80&w=200&auto=format&fit=crop"
+        },
+        {
+          "quote": "From artist contracts to crowd control, this is the only team we trust with a 10,000-person show.",
+          "name": "Kabir Mehta",
+          "role": "Festival Director, Nightfall",
+          "avatar": "https://images.unsplash.com/photo-1573496130141-209d200cebd8?q=80&w=200&auto=format&fit=crop"
+        }
+      ],
+      "cta": {
+        "image": "https://images.unsplash.com/photo-1695229738524-fb6d87f86831?q=80&w=1600&auto=format&fit=crop",
+        "headline": "GOT AN EVENT?<br>LET'S MAKE IT A MOMENT.",
+        "sub": "Tell us what you're planning. We'll figure out everything else."
+      }
+    },
+    "about": {
+      "hero": {
+        "eyebrow": "About Electroz",
+        "title": "YOU BRING THE VISION.<br><span class=\"accent-text\">WE MANAGE THE REST.</span>",
+        "sub": "We're not decorators. We're not just a booking agency. We're the people behind the experience — managing strategy, production, artists, vendors, logistics, guest experience, technology and on-ground execution.",
+        "image": "https://images.unsplash.com/photo-1713816821469-6af8114275c5?q=80&w=1600&auto=format&fit=crop"
+      },
+      "story": {
+        "eyebrow": "Our Story",
+        "headline": "From First Idea<br>To Final Applause.",
+        "lede": "Electroz was built on a simple frustration: too many \"event companies\" stop at ideas and leave the hard part — the execution — to chance.",
+        "paragraphs": [
+          "We started as a small production crew solving problems no one else wanted to touch — the missing generator, the delayed artist flight, the vendor who didn't show. That instinct became a company. Today we run the full stack of an event: strategy, creative direction, vendor and artist management, production, hospitality, logistics and on-ground command — for corporate stages, luxury weddings, touring artists and full-scale concerts alike.",
+          "Big energy. Zero chaos. That's the whole job."
+        ]
+      },
+      "positioning": {
+        "eyebrow": "Our Positioning",
+        "headline": "PLAN. PRODUCE.<br><span class=\"accent-text\">PERFORM.</span>",
+        "lede": "We are an experience management partner — handling the strategy, planning, production, artists, vendors, logistics, guest experience, technology and on-ground execution behind every event we touch."
+      },
+      "values": [
+        {
+          "num": "01",
+          "title": "Obsessive About Detail",
+          "desc": "The hundred small decisions no guest ever notices — because we made them right."
+        },
+        {
+          "num": "02",
+          "title": "Built For Pressure",
+          "desc": "Show-day is not the time to improvise. We plan for the version of the day that goes wrong."
+        },
+        {
+          "num": "03",
+          "title": "Creative, Not Copy-Paste",
+          "desc": "Every brief gets an original idea, not a template with a new logo."
+        },
+        {
+          "num": "04",
+          "title": "One Point Of Contact",
+          "desc": "You talk to one team. We coordinate every vendor, artist and supplier behind the scenes."
+        },
+        {
+          "num": "05",
+          "title": "Network Over Guesswork",
+          "desc": "A decade of relationships with artists, venues, production houses and vendors across India."
+        },
+        {
+          "num": "06",
+          "title": "Numbers, Not Vibes",
+          "desc": "Budgets, timelines and run-sheets that hold up in the field, not just on paper."
+        }
+      ],
+      "team": {
+        "eyebrow": "The Team",
+        "headline": "Planners. Producers.<br>Problem Solvers.",
+        "copy": "Behind every Electroz event is a cross-functional team of strategists, creative directors, production leads, artist managers, hospitality captains and on-ground coordinators — all reporting through a single project owner, so nothing falls through the cracks.",
+        "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1600&auto=format&fit=crop",
+        "ctaLabel": "Work With Us"
+      },
+      "cta": {
+        "image": "https://images.unsplash.com/photo-1522158637959-30385a09e0da?q=80&w=1600&auto=format&fit=crop",
+        "headline": "GOT AN EVENT?<br>LET'S MAKE IT A MOMENT.",
+        "sub": "Tell us what you're planning. We'll figure out everything else."
+      }
+    },
+    "services": {
+      "hero": {
+        "eyebrow": "Services",
+        "title": "FIVE WORLDS.<br><span class=\"accent-text\">ONE TEAM.</span>",
+        "sub": "Corporate. Weddings. Artists. Concerts. Sports. Whatever the brief, we manage strategy, production, people and execution end-to-end.",
+        "image": "https://images.unsplash.com/photo-1678655978189-c1145706996f?q=80&w=1600&auto=format&fit=crop"
+      },
+      "cta": {
+        "image": "https://images.unsplash.com/photo-1706193589333-da530df63ecf?q=80&w=1600&auto=format&fit=crop",
+        "headline": "NOT SURE WHERE<br>TO START?",
+        "sub": "Tell us what you're planning. We'll match it to the right team, the right talent and the right plan."
+      }
+    },
+    "work": {
+      "hero": {
+        "eyebrow": "Selected Work",
+        "title": "BUILT. MANAGED.<br><span class=\"accent-text\">REMEMBERED.</span>",
+        "sub": "A sample of the experiences we've planned, produced and executed end-to-end — across corporate stages, weddings, artists and concerts.",
+        "image": "https://images.unsplash.com/photo-1764593605944-754460a44314?q=80&w=1600&auto=format&fit=crop"
+      },
+      "cta": {
+        "image": "https://images.unsplash.com/photo-1575028992758-02558c4772fd?q=80&w=1600&auto=format&fit=crop",
+        "headline": "YOUR EVENT COULD BE NEXT.",
+        "sub": "Tell us what you're planning. We'll figure out everything else."
+      }
+    },
+    "artists": {
+      "hero": {
+        "eyebrow": "Artist Network",
+        "title": "TALENT THAT CHANGES<br><span class=\"accent-text\">THE ENERGY.</span>",
+        "sub": "Singers, DJs, bands, performers, celebrities, influencers and hosts — booked, negotiated and managed end-to-end.",
+        "image": "https://images.unsplash.com/photo-1727096857692-e9dadf2bc92e?q=80&w=1600&auto=format&fit=crop"
+      },
+      "matchCta": {
+        "headline": "Looking For Someone Specific?",
+        "copy": "Tell us the vibe, the budget and the date — we'll find your perfect match.",
+        "ctaLabel": "Let's Find Your Match"
+      },
+      "cta": {
+        "image": "https://images.unsplash.com/photo-1632008649281-0846891f76bd?q=80&w=1600&auto=format&fit=crop",
+        "headline": "GOT AN ARTIST IN MIND?",
+        "sub": "From shortlist to show-day, we manage the entire relationship.",
+        "primary": "Book an Artist"
+      }
+    },
+    "experiences": {
+      "hero": {
+        "eyebrow": "Our Approach",
+        "title": "ONE TEAM.<br><span class=\"accent-text\">EVERY MOVING PART.</span>",
+        "sub": "Great events don't happen by accident. They happen when hundreds of details move together — perfectly. This is how we manage every one of them.",
+        "image": "https://images.unsplash.com/photo-1615870393091-0242c4ba45c5?q=80&w=1600&auto=format&fit=crop"
+      },
+      "ecoNodes": [
+        "Event Strategy",
+        "Creative Direction",
+        "Venue Management",
+        "Vendor Management",
+        "Artist Management",
+        "Production",
+        "Hospitality",
+        "Logistics",
+        "Guest Management",
+        "Technical Production",
+        "Security",
+        "Crowd Management",
+        "On-Ground Execution",
+        "Post-Event Management"
+      ],
+      "process": [
+        {
+          "num": "01",
+          "title": "Discover",
+          "desc": "Understand the objective, audience, budget and vision."
+        },
+        {
+          "num": "02",
+          "title": "Define",
+          "desc": "Build the event strategy, creative direction and experience roadmap."
+        },
+        {
+          "num": "03",
+          "title": "Design",
+          "desc": "Develop the concept, production plan, entertainment and guest journey."
+        },
+        {
+          "num": "04",
+          "title": "Deliver",
+          "desc": "Coordinate vendors, artists, production, logistics and people."
+        },
+        {
+          "num": "05",
+          "title": "Execute",
+          "desc": "Manage the entire event on-ground, minute by minute."
+        },
+        {
+          "num": "06",
+          "title": "Debrief",
+          "desc": "Measure, document and learn from the experience."
+        }
+      ],
+      "principles": {
+        "eyebrow": "What Never Changes",
+        "headline": "Less Stress.<br>More Wow.",
+        "copy": "Whether it's a 50-person leadership dinner or a 12,000-capacity festival, the same principles hold: one point of contact, a run-sheet built for the worst-case scenario, a network of vetted vendors and artists, and a team on the ground who can make calls in real time.",
+        "image": "https://images.unsplash.com/photo-1630487656049-6db93a53a7e9?q=80&w=1600&auto=format&fit=crop",
+        "checklist": [
+          "A single project owner across strategy, production and execution",
+          "Run-sheets built minute-by-minute, not hour-by-hour",
+          "A vetted network of venues, vendors, artists and crew",
+          "Live, on-ground decision-making — not a call centre back home"
+        ]
+      },
+      "cta": {
+        "image": "https://images.unsplash.com/photo-1539656148476-d0d634acdb05?q=80&w=1600&auto=format&fit=crop",
+        "headline": "BRING THE IDEA.<br>WE'LL BRING THE EXECUTION.",
+        "sub": "Tell us what you're planning. We'll figure out everything else."
+      }
+    },
+    "insights": {
+      "hero": {
+        "eyebrow": "Insights",
+        "title": "NOTES FROM<br><span class=\"accent-text\">THE FIELD.</span>",
+        "sub": "Thinking on event strategy, production and the hundred small decisions behind a great experience.",
+        "image": "https://images.unsplash.com/photo-1624555130581-1d9cca783bc0?q=80&w=1600&auto=format&fit=crop"
+      },
+      "cta": {
+        "image": "https://images.unsplash.com/photo-1764874299025-d8b2251f307d?q=80&w=1600&auto=format&fit=crop",
+        "headline": "HAVE A QUESTION<br>ABOUT YOUR EVENT?",
+        "sub": "Tell us what you're planning. We'll figure out everything else."
+      }
+    },
+    "contact": {
+      "hero": {
+        "eyebrow": "Contact",
+        "title": "LET'S TALK<br><span class=\"accent-text\">EVENTS.</span>",
+        "sub": "Tell us what you're planning — corporate, wedding, artist booking or concert — and we'll take it from there.",
+        "image": "https://images.unsplash.com/photo-1573165759995-5865a394a1aa?q=80&w=1600&auto=format&fit=crop"
+      },
+      "infoHeading": "We Reply Within<br>One Business Day.",
+      "formNote": "By submitting, you agree to be contacted by our team about your event. We don't share your details with anyone else."
+    },
+    "privacy": {
+      "hero": {
+        "eyebrow": "Legal",
+        "title": "PRIVACY<br><span class=\"accent-text\">POLICY.</span>",
+        "sub": "How we collect, use and protect the information you share with us."
+      },
+      "intro": "This Privacy Policy explains what information Electroz Events & Entertainment collects through this website, how it is used, and the choices you have. By using this website, you agree to the practices described below.",
+      "sections": [
+        {
+          "heading": "Information We Collect",
+          "body": "When you submit an enquiry through our contact form, we collect the details you provide — including your name, company or organisation, email address, phone number, event type, date, location, budget range and any other details about your event."
+        },
+        {
+          "heading": "How We Use Your Information",
+          "body": "We use the information you share to respond to your enquiry, understand your event requirements, and get in touch about planning and managing your event. We do not use your information for unsolicited marketing."
+        },
+        {
+          "heading": "Information Sharing",
+          "body": "We do not sell, rent or share your personal information with third parties. Where a vendor, artist or partner needs to be involved to deliver your event, relevant details are shared only as necessary and with your knowledge."
+        },
+        {
+          "heading": "Data Storage & Security",
+          "body": "Enquiry details are stored securely and retained only for as long as needed to respond to and service your request. We take reasonable steps to protect your information from unauthorised access."
+        },
+        {
+          "heading": "Cookies",
+          "body": "This website does not currently use advertising or third-party tracking cookies. Should this change, this policy will be updated accordingly."
+        },
+        {
+          "heading": "Your Rights",
+          "body": "You may request access to, correction of, or deletion of your personal information at any time by contacting us using the details below."
+        },
+        {
+          "heading": "Changes To This Policy",
+          "body": "We may update this Privacy Policy from time to time. Continued use of this website after changes are posted constitutes acceptance of the revised policy."
+        },
+        {
+          "heading": "Contact Us",
+          "body": "For any questions about this Privacy Policy or how your information is handled, please reach out to us using the contact details on our Contact page."
+        }
+      ]
+    },
+    "terms": {
+      "hero": {
+        "eyebrow": "Legal",
+        "title": "TERMS<br><span class=\"accent-text\">OF USE.</span>",
+        "sub": "Please read these terms carefully before using this website or its content."
+      },
+      "intro": "These Terms of Use govern your access to and use of this website. By browsing this website, you agree to be bound by the terms below.",
+      "sections": [
+        {
+          "heading": "Acceptance Of Terms",
+          "body": "By accessing and using this website, you agree to be bound by these Terms of Use. If you do not agree with any part of these terms, please discontinue use of this website."
+        },
+        {
+          "heading": "Ownership Of Content",
+          "body": "All content on this website — including text, photographs, images, videos, logos, graphics and design — is the property of Electroz Events & Entertainment or its clients and licensors, and is protected by applicable intellectual property laws."
+        },
+        {
+          "heading": "Restricted Use Of Images & Content",
+          "body": "Images, photographs and other visual content displayed on this website may not be copied, downloaded, reproduced, distributed or used in any form outside the organisation without prior written permission from Electroz Events & Entertainment."
+        },
+        {
+          "heading": "Accuracy Of Information",
+          "body": "Information presented on this website — including details of events, artists, work and services — is shared in good faith and is believed to be reliable, based on information provided by our clients and partners. We make reasonable efforts to keep it accurate and current but do not guarantee completeness or accuracy at all times."
+        },
+        {
+          "heading": "Acceptable Use",
+          "body": "Visitors agree not to copy, scrape, republish or otherwise use the content of this website — including text, images and any other material — for personal or commercial use without prior authorisation from Electroz Events & Entertainment."
+        },
+        {
+          "heading": "Enforcement",
+          "body": "Electroz Events & Entertainment reserves the right to take appropriate legal action against any unauthorised use, reproduction or distribution of content from this website."
+        },
+        {
+          "heading": "Limitation Of Liability",
+          "body": "This website and its content are provided \"as is\" without warranties of any kind. Electroz Events & Entertainment shall not be liable for any damages arising from the use of, or reliance on, this website or its content."
+        },
+        {
+          "heading": "Third-Party Links",
+          "body": "This website may contain links to third-party websites. We are not responsible for the content, accuracy or practices of these external sites."
+        },
+        {
+          "heading": "Governing Law",
+          "body": "These Terms are governed by the laws of India. Any disputes arising from the use of this website shall be subject to the jurisdiction of the courts in Mumbai, Maharashtra."
+        },
+        {
+          "heading": "Changes To These Terms",
+          "body": "We may revise these Terms at any time. Continued use of this website after changes are posted constitutes acceptance of the revised Terms."
+        },
+        {
+          "heading": "Contact Us",
+          "body": "For any questions about these Terms of Use, please reach out to us using the contact details on our Contact page."
+        }
+      ]
+    }
+  }
+}
